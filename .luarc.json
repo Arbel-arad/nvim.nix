@@ -3,7 +3,7 @@
     "read_globals"
   ],
   "workspace.library": [
-    "/nix/store/pn8l5g128daqj2yfxn55gg6h1f5w0ssn-neovim-unwrapped-d837f77/share/nvim/runtime",
+    "/nix/store/0dy67jh6h6qvggq442c4vi8gkvjisq8i-neovim-unwrapped-ea95526/share/nvim/runtime",
     "${3rd}/luv/library"
   ]
 }

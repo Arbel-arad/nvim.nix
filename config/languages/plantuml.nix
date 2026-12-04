@@ -12,7 +12,7 @@
 
 in {
   extraPackages = [
-    pkgs.plantuml-c4
+    pkgs.plantuml
     puml-lsp
 
     pkgs.feh
