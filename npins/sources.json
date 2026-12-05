@@ -61,9 +61,9 @@
       },
       "branch": "main",
       "submodules": false,
-      "revision": "0970e226a11869028fccf0a9a6d852b4c0d8d6c5",
-      "url": "https://github.com/derekwisong/datui/archive/0970e226a11869028fccf0a9a6d852b4c0d8d6c5.tar.gz",
-      "hash": "sha256-IS85wYUqWuDiVdlyY9GDVr28nIM6fEpBBaJmVvQq/zg="
+      "revision": "ca5953ea1397476d15faa1fb4d51f28d25e10885",
+      "url": "https://github.com/derekwisong/datui/archive/ca5953ea1397476d15faa1fb4d51f28d25e10885.tar.gz",
+      "hash": "sha256-DpRxsiTs0IUKmamENkHsQL9X8SW3A9RWOJ6N2JuAHMg="
     },
     "direnv.nvim": {
       "type": "Git",
@@ -141,9 +141,9 @@
       },
       "branch": "master",
       "submodules": false,
-      "revision": "377996f4280fdbd874c1c0e7f5b8bcfc445ac32f",
-      "url": "https://forgejo.spacetime.technology/nix-mirrors/flake-parts-files/archive/377996f4280fdbd874c1c0e7f5b8bcfc445ac32f.tar.gz",
-      "hash": "sha256-HzFq1p6DQBUDmcwa88PCBHFLkRPEHrVc0jcg50Ha31U="
+      "revision": "f70fbf75c46da56fade8d2ce287eb4a4c0ee2700",
+      "url": "https://forgejo.spacetime.technology/nix-mirrors/flake-parts-files/archive/f70fbf75c46da56fade8d2ce287eb4a4c0ee2700.tar.gz",
+      "hash": "sha256-Ri+jmPBe4+FUkyavOFKtHldKRXyUsVz2DJBe4FmDrMg="
     },
     "fpga-toolchains": {
       "type": "Git",
@@ -169,9 +169,9 @@
       },
       "branch": "master",
       "submodules": false,
-      "revision": "864e25569c9335fc760c1be6cb690029b9ff477f",
-      "url": "https://forgejo.spacetime.technology/arbel/helix.nix/archive/864e25569c9335fc760c1be6cb690029b9ff477f.tar.gz",
-      "hash": "sha256-OkYCTEHy6U4gXDdYUTep/sQOc4/M6jiwXz3M3F4Drbk="
+      "revision": "3013b42f7aee6dd8ec946cbdfe6660c9524c49d2",
+      "url": "https://forgejo.spacetime.technology/arbel/helix.nix/archive/3013b42f7aee6dd8ec946cbdfe6660c9524c49d2.tar.gz",
+      "hash": "sha256-pqV2nE3vGjNCJVb+Zj8TFr7MAjdLpGzbl6sdkGZsn0w="
     },
     "itaranto/preview.nvim": {
       "type": "Git",
@@ -418,9 +418,9 @@
       },
       "branch": "main",
       "submodules": false,
-      "revision": "c0e82cad53833b053f4e1ec2c596cb3b18f00cbf",
-      "url": "https://forgejo.spacetime.technology/nix-mirrors/rust-fenix/archive/c0e82cad53833b053f4e1ec2c596cb3b18f00cbf.tar.gz",
-      "hash": "sha256-I4XtLHtuQa4roY8uky/9PqPSpm5sqt6uWkmY5eRxzN0="
+      "revision": "230493e5919b9cd4d5f422972ed82b336e54012e",
+      "url": "https://forgejo.spacetime.technology/nix-mirrors/rust-fenix/archive/230493e5919b9cd4d5f422972ed82b336e54012e.tar.gz",
+      "hash": "sha256-BQMMgsXafB1zGeo4ewrupIBeywoAOIYPHa90LmtxuWo="
     },
     "screenkey.nvim": {
       "type": "Git",

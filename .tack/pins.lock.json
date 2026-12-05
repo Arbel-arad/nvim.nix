@@ -1,4 +1,7 @@
 {
+  "$declared": {
+    "nixpkgs-stable": "git+https://forgejo.spacetime.technology/nix-mirrors/nixpkgs?ref=nixos-26.11&shallow=1"
+  },
   "bookokrat": {
     "type": "git",
     "url": "https://forgejo.spacetime.technology/mirrors/bookokrat",
@@ -58,10 +61,10 @@
   "nixpkgs-stable": {
     "type": "git",
     "url": "https://forgejo.spacetime.technology/nix-mirrors/nixpkgs",
-    "ref": "refs/heads/nixos-26.05",
-    "rev": "02c2b5b48355961ddce5bb2b7d5dd1a56449ed65",
-    "narHash": "sha256-3bA0YD6HvigPzB3zsjIM2Q7KxflxFDV/+CqQG3n7F08=",
-    "lastModified": 1796214477
+    "ref": "refs/heads/nixos-26.11",
+    "rev": "dd3cfcafd3168dacca0c76edcb40f60247041ade",
+    "narHash": "sha256-T8KUB70oTLD9fjeCP0yS2gNVD4FiVTParnFUtZy42oI=",
+    "lastModified": 1796288735
   },
   "nvf": {
     "type": "git",

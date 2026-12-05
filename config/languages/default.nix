@@ -41,7 +41,7 @@ in lib'.mergeAttrsList [
       pkgs.haskellPackages.hoogle
       pkgs.haskellPackages.ghci-dap
       pkgs.haskellPackages.fast-tags
-      pkgs-stable.haskellPackages.haskell-debug-adapter
+      #pkgs-stable.haskellPackages.haskell-debug-adapter
       pkgs.haskellPackages.cabal-fmt
       pkgs.ormolu
     ];
