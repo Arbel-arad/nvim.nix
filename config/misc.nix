@@ -120,7 +120,7 @@ in {
 
       setupOpts = {
         direction = "float";
-        shell = "bash";
+        shell = "fish";
       };
     };
   };

@@ -22,9 +22,9 @@
       },
       "branch": "main",
       "submodules": false,
-      "revision": "9b1ee1f92fe773fb37c10d6351de34e43105a8a2",
-      "url": "https://github.com/Vaishnav-Sabari-Girish/ComChan/archive/9b1ee1f92fe773fb37c10d6351de34e43105a8a2.tar.gz",
-      "hash": "sha256-TkNvHxfN+VPvTb2Q/zIsgnjTgUvOYB4uUiDwBjiKEB0="
+      "revision": "b77d806180d1e007e0275b235b3ceaa90ea9ed2a",
+      "url": "https://github.com/Vaishnav-Sabari-Girish/ComChan/archive/b77d806180d1e007e0275b235b3ceaa90ea9ed2a.tar.gz",
+      "hash": "sha256-wy8urJb7VzyW+m6pKSpC+RFwKLTjGWPUQFWokeFSaEc="
     },
     "arduino-nvim": {
       "type": "Git",
@@ -61,9 +61,9 @@
       },
       "branch": "main",
       "submodules": false,
-      "revision": "ca5953ea1397476d15faa1fb4d51f28d25e10885",
-      "url": "https://github.com/derekwisong/datui/archive/ca5953ea1397476d15faa1fb4d51f28d25e10885.tar.gz",
-      "hash": "sha256-DpRxsiTs0IUKmamENkHsQL9X8SW3A9RWOJ6N2JuAHMg="
+      "revision": "22dd5dd389e8956258b0ee24f6d32e2f5249db21",
+      "url": "https://github.com/derekwisong/datui/archive/22dd5dd389e8956258b0ee24f6d32e2f5249db21.tar.gz",
+      "hash": "sha256-JuDICa9anTKbPiH8Vagd+SfE6iMg8Z9NNulYLRurTUo="
     },
     "direnv.nvim": {
       "type": "Git",
@@ -141,9 +141,9 @@
       },
       "branch": "master",
       "submodules": false,
-      "revision": "f70fbf75c46da56fade8d2ce287eb4a4c0ee2700",
-      "url": "https://forgejo.spacetime.technology/nix-mirrors/flake-parts-files/archive/f70fbf75c46da56fade8d2ce287eb4a4c0ee2700.tar.gz",
-      "hash": "sha256-Ri+jmPBe4+FUkyavOFKtHldKRXyUsVz2DJBe4FmDrMg="
+      "revision": "84f705978eed2cf1768bc7abfec631710dcce11f",
+      "url": "https://forgejo.spacetime.technology/nix-mirrors/flake-parts-files/archive/84f705978eed2cf1768bc7abfec631710dcce11f.tar.gz",
+      "hash": "sha256-PqRvOQSimfG6G0q5+y/qtrWbAsuXxFlkzjaEigV8Uzw="
     },
     "fpga-toolchains": {
       "type": "Git",
@@ -247,9 +247,9 @@
       },
       "branch": "master",
       "submodules": false,
-      "revision": "cfa2d58f4537aca6ca83e2de1a0d9f1491121264",
-      "url": "https://github.com/mfussenegger/nvim-dap/archive/cfa2d58f4537aca6ca83e2de1a0d9f1491121264.tar.gz",
-      "hash": "sha256-9T6EL8mZ1rddDXBNvkh68jQSKK1bhi73IvyD6v464x8="
+      "revision": "844fb68fb8716fb85e68e133668f4f195ac7aa5f",
+      "url": "https://github.com/mfussenegger/nvim-dap/archive/844fb68fb8716fb85e68e133668f4f195ac7aa5f.tar.gz",
+      "hash": "sha256-Niy5bMAILa6TGH3uNyni7HGoiMdW4Zv4jdq5422R4i0="
     },
     "nvim-dap-disasm": {
       "type": "Git",
@@ -261,9 +261,9 @@
       },
       "branch": "master",
       "submodules": false,
-      "revision": "44c6eb0ec369962316b3d7c35d109be66666c6c1",
-      "url": "https://codeberg.org/Jorenar/nvim-dap-disasm/archive/44c6eb0ec369962316b3d7c35d109be66666c6c1.tar.gz",
-      "hash": "sha256-o/hL4uPhTCbo4x+SFdA+b7Frt+7mvdIPfiAkzL2ODDw="
+      "revision": "b1a19c057e9c16921159dc68d6c0d8810c8f474c",
+      "url": "https://codeberg.org/Jorenar/nvim-dap-disasm/archive/b1a19c057e9c16921159dc68d6c0d8810c8f474c.tar.gz",
+      "hash": "sha256-Qcxxxvf7p6v5UEhyKI9pLuS1353G4IcuvAvDp9019K4="
     },
     "nvim-dap-probe-rs": {
       "type": "Git",
@@ -287,9 +287,9 @@
       },
       "branch": "master",
       "submodules": false,
-      "revision": "f31deba47fe3ee6ff8d2f13d9dbd06b2d1ae06b5",
-      "url": "https://github.com/LiadOz/nvim-dap-repl-highlights/archive/f31deba47fe3ee6ff8d2f13d9dbd06b2d1ae06b5.tar.gz",
-      "hash": "sha256-1QjmDy4v1AvNs5F4V8C3Lu7CVQH+uOV8gU855oz2IjY="
+      "revision": "393f31b403f276ff7cae2a6a1d6e5a61520197d2",
+      "url": "https://github.com/LiadOz/nvim-dap-repl-highlights/archive/393f31b403f276ff7cae2a6a1d6e5a61520197d2.tar.gz",
+      "hash": "sha256-JUSMqY7jbS5CbX9KsuCnPrYLGgjbZAyaZKqjTmNP0rI="
     },
     "nvim-platformio.lua": {
       "type": "Git",
@@ -391,9 +391,9 @@
       },
       "branch": "main",
       "submodules": false,
-      "revision": "33198ba0533d6a514f9a48cb472e40407c2ea9f6",
-      "url": "https://github.com/Apeiros-46B/qalc.nvim/archive/33198ba0533d6a514f9a48cb472e40407c2ea9f6.tar.gz",
-      "hash": "sha256-E1fUczmZ7B852OHxdPz7U0Zdhvl/qihp0cXZv/5HHts="
+      "revision": "d882b8f8f44c24af615e7f9129da724de6c9d374",
+      "url": "https://github.com/Apeiros-46B/qalc.nvim/archive/d882b8f8f44c24af615e7f9129da724de6c9d374.tar.gz",
+      "hash": "sha256-1sv/3iF2k0kiFuEHzwHmTnTrnzTV//whOd70XYY9MbM="
     },
     "rush": {
       "type": "Git",
@@ -404,9 +404,9 @@
       },
       "branch": "main",
       "submodules": false,
-      "revision": "918ff58157d215b48941fac5bc51ae35b02b9b29",
-      "url": "https://github.com/rockorager/rush/archive/918ff58157d215b48941fac5bc51ae35b02b9b29.tar.gz",
-      "hash": "sha256-SoAMV9Zn3dnEUSEFRaJePeMyZSa+tcsTUWlOo4JugzI="
+      "revision": "1da97fbd47cc032fe53c055aa5b51ccb1daa0546",
+      "url": "https://github.com/rockorager/rush/archive/1da97fbd47cc032fe53c055aa5b51ccb1daa0546.tar.gz",
+      "hash": "sha256-LdADdbybpfTn9peKxyDTrMZd8UxlGAHrcP6aLgI3ah4="
     },
     "rust-fenix": {
       "type": "Git",
@@ -418,9 +418,9 @@
       },
       "branch": "main",
       "submodules": false,
-      "revision": "230493e5919b9cd4d5f422972ed82b336e54012e",
-      "url": "https://forgejo.spacetime.technology/nix-mirrors/rust-fenix/archive/230493e5919b9cd4d5f422972ed82b336e54012e.tar.gz",
-      "hash": "sha256-BQMMgsXafB1zGeo4ewrupIBeywoAOIYPHa90LmtxuWo="
+      "revision": "2d8b7ddf13dbde7c672784fb3dc9dce9f7adf9a7",
+      "url": "https://forgejo.spacetime.technology/nix-mirrors/rust-fenix/archive/2d8b7ddf13dbde7c672784fb3dc9dce9f7adf9a7.tar.gz",
+      "hash": "sha256-0ncpjIJXktcXMzmo7vffIra7C3X6xG5gl9mcfq9o7Yk="
     },
     "screenkey.nvim": {
       "type": "Git",
@@ -536,9 +536,9 @@
       },
       "branch": "main",
       "submodules": false,
-      "revision": "bd67efe408d4816e25e8491cc5ad4088e708a69a",
-      "url": "https://github.com/folke/trouble.nvim/archive/bd67efe408d4816e25e8491cc5ad4088e708a69a.tar.gz",
-      "hash": "sha256-6U/KWjvRMxWIxcsI2xNU/ltfgkaFG4E3BdzC7brK/DI="
+      "revision": "2013559c707ee997a205b29fb21cdde058bb9ad7",
+      "url": "https://github.com/folke/trouble.nvim/archive/2013559c707ee997a205b29fb21cdde058bb9ad7.tar.gz",
+      "hash": "sha256-iALK7rGZQwbPb+pAw5wqUofhVqPkoo49y6S4pwpMSpg="
     },
     "vim-zellij-navigator": {
       "type": "Git",
