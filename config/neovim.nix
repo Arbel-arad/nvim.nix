@@ -32,7 +32,7 @@
 in {
   vim = lib'.mergeAttrsList [
     modules.config.nvim
-    (import ./misc.nix { inherit self npins nvimSize pkgs lib; })
+    (import ./misc.nix { inherit self inputs npins nvimSize pkgs lib; })
     (import ./utils.nix { inherit nvimSize inputs npins pkgs lib; })
     (import ./languages { inherit nvimSize inputs npins nvf pkgs pkgs-stable lib lib'; })
     (import ./lsp.nix { inherit nvimSize inputs pkgs lib; })

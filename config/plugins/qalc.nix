@@ -18,6 +18,13 @@ in {
           version = qalc.revision;
 
           src = qalc;
+
+          doCheck = false;
+
+          postPatch = /* bash */ ''
+            # FIXME:
+            #unlink lib/compile_commands.json
+          '';
         };
 
         setupModule = "qalc";

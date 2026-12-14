@@ -10,6 +10,7 @@
     "nixpkgs-stable": "git+https://forgejo.spacetime.technology/nix-mirrors/nixpkgs?ref=nixos-26.11&shallow=1",
     "nvf": "git+https://forgejo.spacetime.technology/arbel/nvf?shallow=1",
     "nvim-nightly": "git+https://forgejo.spacetime.technology/nix-mirrors/neovim-nightly-overlay?shallow=1",
+    "rush": "git+https://forgejo.spacetime.technology/mirrors/rush?shallow=1",
     "rust-overlay": "git+https://forgejo.spacetime.technology/nix-mirrors/rust-overlay?shallow=1",
     "rustowl-flake": "git+https://forgejo.spacetime.technology/nix-mirrors/rustowl-flake.git?shallow=1",
     "spectrum-os": "git+https://forgejo.spacetime.technology/mirrors/spectrum-os?shallow=1",
@@ -83,17 +84,25 @@
     "type": "git",
     "url": "https://forgejo.spacetime.technology/arbel/nvf",
     "ref": "HEAD",
-    "rev": "79f85f5ec64ea0387797455fa3815aebecbac279",
-    "narHash": "sha256-JWToBr7DEfSzyUnGV72YpMVzHAr/Y+QUXkeXO7oXnA0=",
-    "lastModified": 1795554683
+    "rev": "5cb0d70f0ffb54896c71eda893db96ad05cfef13",
+    "narHash": "sha256-ZiWOlCC7NhW4EwcRld33nVp4kFlB2AMwW3wXFUbu1ZE=",
+    "lastModified": 1797199275
   },
   "nvim-nightly": {
     "type": "git",
     "url": "https://forgejo.spacetime.technology/nix-mirrors/neovim-nightly-overlay",
     "ref": "HEAD",
-    "rev": "684bbb62cafdb1262aa6a94fd0854ec03fbf946f",
-    "narHash": "sha256-3nwqUwJ8x1ZcAToj6zqdFJsN+bEmNKTS3/pPbiRbDbQ=",
-    "lastModified": 1797148215
+    "rev": "45f0074c6090ce9037e06e377de0d5f74044cc0c",
+    "narHash": "sha256-V58Cfk1zLl6cM/1fVMsQffF9zxWTW1N/c5cHWML5/1U=",
+    "lastModified": 1797206559
+  },
+  "rush": {
+    "type": "git",
+    "url": "https://forgejo.spacetime.technology/mirrors/rush",
+    "ref": "HEAD",
+    "rev": "1da97fbd47cc032fe53c055aa5b51ccb1daa0546",
+    "narHash": "sha256-LdADdbybpfTn9peKxyDTrMZd8UxlGAHrcP6aLgI3ah4=",
+    "lastModified": 1794429882
   },
   "rust-overlay": {
     "type": "git",

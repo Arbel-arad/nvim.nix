@@ -155,9 +155,9 @@
       },
       "branch": "master",
       "submodules": false,
-      "revision": "f6a347c885c17f22f4c65534e33cbe76cb8e2a2a",
-      "url": "https://forgejo.spacetime.technology/arbel/fpga-toolchains/archive/f6a347c885c17f22f4c65534e33cbe76cb8e2a2a.tar.gz",
-      "hash": "sha256-479KVnZj8qfj4KwsHcsTd1FwfHfwsMXsPd+gTwrPkWs="
+      "revision": "cc0fb8428d6f713f8624dc98f0ab971666af6d88",
+      "url": "https://forgejo.spacetime.technology/arbel/fpga-toolchains/archive/cc0fb8428d6f713f8624dc98f0ab971666af6d88.tar.gz",
+      "hash": "sha256-2vQEF+ogI0nM82QlLj8ahFS+HlSAvHtqNhpKIdjpRFM="
     },
     "helix.nix": {
       "type": "Git",
@@ -391,22 +391,9 @@
       },
       "branch": "main",
       "submodules": false,
-      "revision": "d882b8f8f44c24af615e7f9129da724de6c9d374",
-      "url": "https://github.com/Apeiros-46B/qalc.nvim/archive/d882b8f8f44c24af615e7f9129da724de6c9d374.tar.gz",
-      "hash": "sha256-1sv/3iF2k0kiFuEHzwHmTnTrnzTV//whOd70XYY9MbM="
-    },
-    "rush": {
-      "type": "Git",
-      "repository": {
-        "type": "GitHub",
-        "owner": "rockorager",
-        "repo": "rush"
-      },
-      "branch": "main",
-      "submodules": false,
-      "revision": "1da97fbd47cc032fe53c055aa5b51ccb1daa0546",
-      "url": "https://github.com/rockorager/rush/archive/1da97fbd47cc032fe53c055aa5b51ccb1daa0546.tar.gz",
-      "hash": "sha256-LdADdbybpfTn9peKxyDTrMZd8UxlGAHrcP6aLgI3ah4="
+      "revision": "33198ba0533d6a514f9a48cb472e40407c2ea9f6",
+      "url": "https://github.com/Apeiros-46B/qalc.nvim/archive/33198ba0533d6a514f9a48cb472e40407c2ea9f6.tar.gz",
+      "hash": "sha256-E1fUczmZ7B852OHxdPz7U0Zdhvl/qihp0cXZv/5HHts="
     },
     "rust-fenix": {
       "type": "Git",

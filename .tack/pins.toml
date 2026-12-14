@@ -101,3 +101,6 @@ url = "git+https://forgejo.spacetime.technology/nix-mirrors/nixpak?shallow=1"
 
 [inputs.nixpkgs-stable]
 url = "git+https://forgejo.spacetime.technology/nix-mirrors/nixpkgs?ref=nixos-26.11&shallow=1"
+
+[inputs.rush]
+url = "git+https://forgejo.spacetime.technology/mirrors/rush?shallow=1"

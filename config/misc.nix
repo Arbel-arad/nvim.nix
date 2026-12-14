@@ -1,4 +1,4 @@
-{ self, npins, nvimSize, pkgs, lib }: let
+{ self, inputs, npins, nvimSize, pkgs, lib }: let
 
   enableExtra = nvimSize <= 300;
 
@@ -75,9 +75,7 @@ in {
     pkgs.uutils-coreutils-noprefix
     pkgs.uutils-findutils
 
-    (pkgs.callPackage ../tools/rush.nix {
-      src = npins.rush;
-    })
+    inputs.rush.packages.${pkgs.stdenv.hostPlatform.system}.default
   ];
 
   enableLuaLoader = true;
