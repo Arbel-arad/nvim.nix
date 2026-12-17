@@ -5,6 +5,7 @@
     "flake-parts": "git+https://forgejo.spacetime.technology/nix-mirrors/flake-parts?shallow=1",
     "lsp-inputs": "git+https://forgejo.spacetime.technology/arbel/nix-lsp-inputs?shallow=1",
     "microvm": "git+https://forgejo.spacetime.technology/nix-mirrors/microvm.nix?shallow=1",
+    "nib": "git+https://forgejo.spacetime.technology/nix-mirrors/nib?shqllow=1",
     "nixpak": "git+https://forgejo.spacetime.technology/nix-mirrors/nixpak?shallow=1",
     "nixpkgs": "git+https://forgejo.spacetime.technology/nix-mirrors/nixpkgs?ref=master&shallow=1",
     "nixpkgs-stable": "git+https://forgejo.spacetime.technology/nix-mirrors/nixpkgs?ref=nixos-26.11&shallow=1",
@@ -55,6 +56,14 @@
     "rev": "b3d2faec8b67921d5ddbd424c52bef040f5d17d7",
     "narHash": "sha256-fFQUHk4pH4UgU3KfdW5+FxER3kft7UjLhJDoO3Me0RA=",
     "lastModified": 1796148669
+  },
+  "nib": {
+    "type": "git",
+    "url": "https://forgejo.spacetime.technology/nix-mirrors/nib",
+    "ref": "HEAD",
+    "rev": "c03c6f4ca1e68c273b6992353b646f97ecccd39e",
+    "narHash": "sha256-W8FxnpKK6Fq5wNxKAfv0UH5hJHaVIFveH8iZRk1ZjA0=",
+    "lastModified": 1797363942
   },
   "nixpak": {
     "type": "git",

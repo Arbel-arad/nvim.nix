@@ -2,9 +2,14 @@
 
   enableExtra = nvimSize <= 600;
 
+  inherit (pkgs.stdenv.hostPlatform) system;
+
+  nib = inputs.nib.packages.${system}.default;
+
 in {
   extraPackages = lib.optionals enableExtra [
     pkgs-stable.sbomnix
+    nib
   ];
 
   languages = {
@@ -31,8 +36,27 @@ in {
 
   lsp = {
     servers = {
-      nil = {
+      nib = {
         enable = true;
+
+        cmd = [
+          "${nib}/bin/nib"
+          "lsp"
+        ];
+
+        filetypes = [
+          "nix"
+        ];
+
+        root_markers = [
+          "nib.toml"
+          "flake.nix"
+          ".git"
+        ];
+      };
+
+      nil = {
+        enable = lib.mkForce false;
 
         cmd = lib.mkForce [
           "${lib.getExe pkgs.nil}"
@@ -44,7 +68,6 @@ in {
 
         root_markers = [
           "flake.nix"
-          "flake.lock"
           ".git"
         ];
 
@@ -91,7 +114,7 @@ in {
       };
 
       nixd = lib.mkIf enableExtra {
-        enable = enableExtra;
+        enable = lib.mkForce false;
 
         cmd = lib.mkForce [
           "${lib.getExe pkgs.nixd}"

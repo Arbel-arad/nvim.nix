@@ -10,7 +10,7 @@ in {
   extraPackages = lib.optionals enable [
     (if pkgs.stdenv.hostPlatform.isAarch64
       then pkgs.cargo
-      else (pkgs.rust-bin.fromRustupToolchain {
+      else pkgs.rust-bin.fromRustupToolchain {
         channel = "nightly";
 
         components = [
@@ -44,6 +44,7 @@ in {
 
           # Embedded microcontrollers
           "thumbv6m-none-eabi"
+          "thumbv7em-none-eabi"
           "thumbv7em-none-eabihf"
           "thumbv8m.main-none-eabihf"
           "riscv32imc-unknown-none-elf"
@@ -59,7 +60,7 @@ in {
           #"xtensa-esp32s3-espidf"
           #"xtensa-esp32s3-none-elf"
         ];
-      })
+      }
     )
 
     pkgs.cargo-deny
